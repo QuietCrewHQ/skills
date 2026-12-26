@@ -1,0 +1,15 @@
+#!/bin/sh
+# Makes a copy of this marketplace whose plugin talks to another QuietCrew server, for testing against one that runs
+# on your own machine:
+#
+#   bin/dev-copy http://localhost:3000 /path/to/a/new/folder
+#
+# Then, in a throwaway Claude Code config:  claude plugin install quietcrew --marketplace /path/to/a/new/folder
+set -e
+[ $# -eq 2 ] || { echo "usage: bin/dev-copy <QuietCrew address> <new folder>" >&2; exit 64; }
+here=$(cd "$(dirname "$0")/.." && pwd)
+rm -rf "$2"
+mkdir -p "$2"
+cp -R "$here/.claude-plugin" "$here/plugins" "$2/"
+printf '{\n  "mcpServers": {\n    "quietcrew": {"type": "http", "url": "%s/mcp"}\n  }\n}\n' "${1%/}" > "$2/plugins/quietcrew/.mcp.json"
+echo "Copied to $2, talking to ${1%/}/mcp"

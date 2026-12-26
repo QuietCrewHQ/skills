@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "quietcrew": {"type": "http", "url": "https://app.quietcrew.io/mcp"}
+  }
+}

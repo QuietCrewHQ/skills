@@ -1,0 +1,15 @@
+{
+  "name": "quietcrew",
+  "description": "QuietCrew's own plugin for Claude Code: hire, set up and run your crews of AI employees.",
+  "owner": {
+    "name": "QuietCrew",
+    "url": "https://quietcrew.io"
+  },
+  "plugins": [
+    {
+      "name": "quietcrew",
+      "source": "./plugins/quietcrew",
+      "description": "Hire, set up and run your QuietCrew crews from Claude Code."
+    }
+  ]
+}

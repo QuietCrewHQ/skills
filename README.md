@@ -26,3 +26,7 @@ The first time Claude uses it, you sign in to QuietCrew in your browser: pick yo
 - `/quietcrew:setup`, which hires a crew and sets it up in the chat, step by step.
 
 Keys and passwords never go through Claude: when a crew needs one, Claude gives you a link to QuietCrew's Vault.
+
+## License
+
+[MIT](LICENSE). It covers the files in this repository, not the QuietCrew service or its name and logo.

@@ -1,11 +1,13 @@
 {
   "name": "quietcrew",
   "description": "Hire, set up and run your QuietCrew crews from Claude Code.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "QuietCrew",
     "url": "https://quietcrew.io"
   },
   "homepage": "https://quietcrew.io",
-  "privacyPolicyUrl": "https://quietcrew.io/privacy/"
+  "privacyPolicyUrl": "https://quietcrew.io/privacy/",
+  "license": "MIT",
+  "icon": "./icon.png"
 }

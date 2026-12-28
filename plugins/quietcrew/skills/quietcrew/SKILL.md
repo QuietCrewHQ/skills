@@ -14,9 +14,9 @@ never have to open QuietCrew.
 
 ## Where to start
 
-- **New, nobody hired, or a crew to hire or set up:** call `setup`. It says where things stand and the one next step,
-  with the tool that does it. Do that step, say in a line what you did, and call `setup` again. Go on until it says
-  the crew is at work.
+- **New, nobody hired, or a crew or an employee to hire or set up:** call `setup`. It says where things stand and the
+  one next step, with the tool that does it. Do that step, say in a line what you did, and call `setup` again. Go on
+  until it says they are at work.
 - **Anything else:** call `overview`, or `needs_attention` for what waits on the person.
 
 The first call asks the person to sign in to QuietCrew in their browser: they pick their account and press Allow.
@@ -38,6 +38,15 @@ The first call asks the person to sign in to QuietCrew in their browser: they pi
    happens, as `setup` lists them. They say yes here.
 5. **Meet the lead.** The lead opens a thread in the crew's channel. Read it with `read_thread`, tell the person what
    the lead asks, and answer with `send_message`.
+
+## Setting one employee up
+
+1. **Agree the job and a name** with the person, then hire with `hire_employee`.
+2. **Hand over the job** with `send_message`, in the thread `setup` gives: what to do, how often, where, what to do with
+   the result, and a few lines on what the business sells and who it is for, from the project.
+3. **Sign the computer in to Claude** with `sign_in_to_claude`, as for a crew.
+4. **Answer what the employee asks.** It leads from there: read its thread with `read_thread`, tell the person what it
+   asks, and answer for them, until its first run.
 
 ## Rules
 
